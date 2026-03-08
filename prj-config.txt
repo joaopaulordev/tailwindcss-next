@@ -1,0 +1,18 @@
+pnpm add -D tailwindcss@^3 postcss autoprefixer
+npx tailwindcss init -p
+
+pnpm add lucide-react
+
+pnpm add @radix-ui/react-tabs
+pnpm add @radix-ui/react-select
+pnpm add @radix-ui/react-collapsible
+pnpm add @radix-ui/react-scroll-area
+
+pnpm add framer-motion
+
+pnpm add @formkit/auto-animate
+
+pnpm add tailwind-variants@^0.1.13
+pnpm add tailwind-merge
+
+pnpm add next-themes
